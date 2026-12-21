@@ -1,2 +1,16 @@
-# NetFlix-Clone
-Netflex is a Netflix-inspired streaming UI built with React and Vite, featuring Firebase authentication, TMDB movie browsing, and responsive layouts.
+# React + Vite
+
+This template provides a minimal setup for getting React working in Vite with HMR and some ESLint rules.
+
+Currently, two official plugins are available:
+
+- [@vitejs/plugin-react](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react) uses Oxc
+- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-swc) uses SWC
+
+## React Compiler
+
+The React Compiler is not enabled on this template because of its impact on build and performance. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+
+## Expanding the ESLint configuration
+
+If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. To add the TypeScript template, see [this documentation](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts).
